@@ -1,0 +1,19 @@
+<Project>
+
+  <ItemGroup>
+    <PackageVersion Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageVersion Include="Microsoft.Maui.Controls" Version="11.0.20" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="11.0.1" />
+
+    <!-- SQLCipher. Never also reference sqlite-net-pcl: both ship a SQLite native library and the
+         plain one can win, leaving the database unencrypted (DECISIONS.md, 2026-12-17). The bundle is
+         pinned above sqlite-net-sqlcipher's own floor so the newest native SQLCipher builds are used. -->
+    <PackageVersion Include="sqlite-net-sqlcipher" Version="1.9.172" />
+    <PackageVersion Include="SQLitePCLRaw.bundle_e_sqlcipher" Version="2.1.11" />
+
+    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+
+</Project>

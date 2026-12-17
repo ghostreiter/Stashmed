@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!--
+    allowBackup="false" and the extraction rules keep Android from copying the encrypted database, its key or
+    preferences to Google backup or to a new phone (Android 12+ device transfer ignores allowBackup alone).
+    Recovery is only through the app's own passphrase backup.
+  -->
+  <application
+      android:allowBackup="false"
+      android:fullBackupContent="false"
+      android:dataExtractionRules="@xml/data_extraction_rules"
+      android:icon="@mipmap/appicon"
+      android:roundIcon="@mipmap/appicon_round"
+      android:supportsRtl="true"></application>
+  <!-- Catalog downloads only. User data never goes to a server. -->
+  <uses-permission android:name="android.permission.INTERNET" />
+</manifest>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="StashMed.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:StashMed.Views"
+    Title="Stash Med">
+
+    <TabBar>
+        <ShellContent
+            Title="Stashes"
+            ContentTemplate="{DataTemplate views:StashesPage}"
+            Route="stashes" />
+        <ShellContent
+            Title="Alerts"
+            ContentTemplate="{DataTemplate views:AlertsPage}"
+            Route="alerts" />
+        <ShellContent
+            Title="Settings"
+            ContentTemplate="{DataTemplate views:SettingsPage}"
+            Route="settings" />
+    </TabBar>
+
+</Shell>

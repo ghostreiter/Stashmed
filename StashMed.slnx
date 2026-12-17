@@ -1,0 +1,9 @@
+<Solution>
+  <!-- The MAUI app (src/StashMed) is built on its own because it needs the MAUI workloads; see README. -->
+  <Folder Name="/src/">
+    <Project Path="src/StashMed.Core/StashMed.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StashMed.Core.Tests/StashMed.Core.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,10 @@
+# Source files use CRLF, matching .editorconfig.
+* text=auto eol=crlf
+
+# Shell scripts run on macOS build hosts and must keep LF.
+*.sh text eol=lf
+
+*.png binary
+*.jpg binary
+*.ttf binary
+*.db3 binary

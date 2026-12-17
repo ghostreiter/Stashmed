@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Models, Data and Services: everything without UI code. A plain net11.0 library so the rules, the
+    encrypted database and the alert logic run in unit tests on a desktop, with no device or emulator
+    (DECISIONS.md, 2026-12-17).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>StashMed.Core</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="sqlite-net-sqlcipher" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlcipher" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="StashMed.Core.Tests" />
+  </ItemGroup>
+
+</Project>
